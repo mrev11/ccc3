@@ -1,9 +1,10 @@
 #!/bin/bash
 
+#set -x
+
 unset COMPILER_NAME
 
 VER=$(c++ -v 2>&1 | grep \ version)
-VER=${VER%(*}
 # echo $VER
 
 for tag in $VER; do
@@ -11,6 +12,7 @@ for tag in $VER; do
         COMPILER_NAME=$tag
     elif [[ $tag =~ [0-9]*\.[0-9]*\.[0-9]* ]]; then
         COMPILER_VERSION=$tag
+        break
     fi
 done
 

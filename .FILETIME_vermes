@@ -1,5 +1,6 @@
-f723defb7200361d3262cff489b2a90d39978d11 2026111214:29:15-UTC ./ccclib/src/buildnumber_ccc.prg
-202bfd02ffb4e1c9dd5a449c3c0f5da6143a4520 2026111214:27:39-UTC ./CHANGELOG_vermes
+cf62b444507741ed404b1152971ed6e99594315f 2026111316:25:21-UTC ./ccclib/src/buildnumber_ccc.prg
+a60831ad757d6fbe62ab83b69405b6681cfa63ad 2026111316:24:51-UTC ./CHANGELOG_vermes
+1ac2ceb868cbd9d9534a67ee661b1dfa4da2efaf 2026111316:17:05-UTC ./tools/socket/ssl/sslctx_verifycb.cpp
 a83de2798d42c527f44b5838f9f548ffc18f7814 2026111214:23:10-UTC ./usr/bin/_cpp_version.sh
 d8568bdce2d6fd5a9ea14431668611624a4f8c35 2026111214:20:30-UTC ./usr/options/linux/gcc/cppver.exp
 5359eefa87809f64359d51ebfc6b740756913e20 2026111214:02:24-UTC ./log-install
@@ -838,7 +839,6 @@ b2d459f5e187eaeb46f45dc9ae973938ecf01908 2025010918:35:56-UTC ./tools/crypto/pem
 14fb98bbc239f931079751c5060b5b74d9688a9a 2025010918:35:09-UTC ./tools/crypto/des.cpp
 98530fa26295343a375f02ac575d6fe2610025c3 2025010918:34:44-UTC ./tools/crypto/crypterr.cpp
 80771982e9e3d654e7f5919fff09956f8aa91dd2 2025010918:33:49-UTC ./tools/crypto/blowfish.cpp
-8f7327db937ae8d43035f3e170237c1bde402a8b 2025010918:33:08-UTC ./tools/socket/ssl/sslctx_verifycb.cpp
 a651ac88494780825c5ece3fbb420ccca66636b8 2025010918:32:28-UTC ./tools/socket/ssl/sslctx_funif.cpp
 84353bf220de9f68d7fb2e27b6eb9f89633ca0f1 2025010918:30:56-UTC ./terminal/sslforw/context.cpp
 2c94951bb2467af3dc8d3a1469f6db1e475c4626 2025010918:30:14-UTC ./terminal/sslforw/serveclient.cpp

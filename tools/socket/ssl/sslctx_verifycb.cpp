@@ -50,7 +50,7 @@
 #endif
 
 //--------------------------------------------------------------------------
-static void print_cn_name(X509_NAME* const name)
+static void print_cn_name(const X509_NAME* const name)
 {
     VALUE *cert_info_blk=0;
     if( TOP()->type==TYPE_BLOCK )
@@ -73,13 +73,13 @@ static void print_cn_name(X509_NAME* const name)
         return;
     }
 
-    X509_NAME_ENTRY* entry=X509_NAME_get_entry(name,idx);
+    const X509_NAME_ENTRY* entry=X509_NAME_get_entry(name,idx);
     if( !entry )
     {
         return;
     }
 
-    ASN1_STRING *data=X509_NAME_ENTRY_get_data(entry);
+    const ASN1_STRING *data=X509_NAME_ENTRY_get_data(entry);
     if( !data )
     {
         return;
@@ -211,7 +211,7 @@ int sslctx_verifycb(int preverify_ok, X509_STORE_CTX *ctx)
         {
             //server certificate
 
-            X509_NAME *sname=X509_get_subject_name(cert);
+            const X509_NAME *sname=X509_get_subject_name(cert);
             print_cn_name(sname);
             print_san_name(cert);
         }

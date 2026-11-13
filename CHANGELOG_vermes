@@ -1,3 +1,4 @@
+2028.11.13 sslctx_verifycb.cpp: kovetve a compiler/library valtozasa;
 
 2028.11.12 javitott _cpp_version.sh
   (a korabbi valtozat nem mukodott a megvaltozott RedHat-fele gcc-vel);

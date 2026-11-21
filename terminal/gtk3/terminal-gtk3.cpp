@@ -591,7 +591,7 @@ static int cb_key_press_event(GtkWidget *widget, GdkEventKey*event, gpointer dat
     //printf("code=%d state=%d keyval=%x length=%d string=[%s] asc=%d\n", code,state,keyval,length,string,asc);
 
 
-    if( code==22 && state==2 )
+    if( code==22 && (state&7)==2 )
     {
         //ctrl-v (paste)
 

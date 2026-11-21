@@ -96,6 +96,10 @@ if test -f /usr/include/gtk-3.0/gtk/gtk.h; then
     ( cd terminal/gtk3 && m )
 fi
 
+if test -f /usr/include/gtk-4.0/gtk/gtk.h; then
+    ( cd terminal/gtk4 && m )
+fi
+
 
 #-------------------
 # msk2say

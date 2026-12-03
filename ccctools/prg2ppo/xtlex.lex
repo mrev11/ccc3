@@ -90,6 +90,7 @@ static void raw_end()
 hex          [0-9a-fA-F]
 number       [0-9]+("."[0-9]+|"")
 numberb      [0][bB][01]+
+numbero      [0][oO][01234567]+
 numberx      [0][xX]{hex}+
 symbol       [_a-zA-Z][_a-zA-Z0-9]*
 string       ("\""[^\"\n]*"\""|"\'"[^\'\n]*"\'")
@@ -114,6 +115,7 @@ sep          "/**/"
 {symbol}            xtlexstore(yytext);
 {number}            xtlexstore(yytext);
 {numberb}           xtlexstore(yytext);
+{numbero}           xtlexstore(yytext);
 {numberx}           xtlexstore(yytext);
 {string}            xtlexstore(yytext); 
 {binarya}           xtlexstore(yytext); 

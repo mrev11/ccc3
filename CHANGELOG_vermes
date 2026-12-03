@@ -1,13 +1,15 @@
-2028.11.21 terminal-gtk4;
+2026.12.03 prg2ppo-ban oktalis szamok;
 
-2028.11.13 sslctx_verifycb.cpp: kovetve a compiler/library valtozasa;
+2026.11.21 terminal-gtk4;
 
-2028.11.12 javitott _cpp_version.sh
+2026.11.13 sslctx_verifycb.cpp: kovetve a compiler/library valtozasa;
+
+2026.11.12 javitott _cpp_version.sh
   (a korabbi valtozat nem mukodott a megvaltozott RedHat-fele gcc-vel);
 
-2028.10.29 percent-encoding;
+2026.10.29 percent-encoding;
 
-2028.10.29
+2026.10.29
   tools/json/strbuffer: buffer-be író ? és ?? operátorok;
   tools/json/json_tostr: json-t ír strbuffer-be (temp fájl nélkül);
 

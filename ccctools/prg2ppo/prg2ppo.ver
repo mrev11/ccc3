@@ -1,6 +1,8 @@
-#define VERSION  "1.7.0"
+#define VERSION  "1.7.1"
 
 #ifdef _VERZIO_TORTENET_
+
+2026.12.03 -- 1.7.1  ki volt felejtve az oktalis szamok tamogatasa
 
 2026.08.11 -- 1.7.0  ampersend (&) operator
 

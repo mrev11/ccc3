@@ -1,3 +1,7 @@
+2026.12.06
+   A (regi) pcre konyvtarat kihagytak az ujabb Linuxokbol,
+   ezert a cccx_pcre es cccx_regex konyvtarak forditasa kihagyva.
+
 2026.12.03 prg2ppo-ban oktalis szamok;
 
 2026.11.21 terminal-gtk4;

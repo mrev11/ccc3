@@ -17,8 +17,6 @@ source make_verf 3
 ( cd tools/dbaseiii         && m )
 ( cd tools/dbfview          && m )
 ( cd tools/json             && m )                                
-( cd tools/pcre             && m )                                
-( cd tools/regex            && m )
 ( cd tools/setperm          && m )
 ( cd tools/smtp_client      && m )
 ( cd tools/sql2             && m )
